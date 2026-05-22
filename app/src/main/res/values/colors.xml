@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#555555</color>
+    <color name="text_tertiary">#999999</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <!-- Accent -->
+    <color name="accent_blue">#42A5F5</color>
+    <color name="accent_green">#4CAF50</color>
+    <color name="accent_red">#FF5252</color>
+    <color name="accent_orange">#FF9800</color>
+
+    <!-- Divider -->
+    <color name="divider">#EEEEEE</color>
+
+    <!-- Status Bar -->
+    <color name="status_bar">#FAFAFA</color>
+</resources>

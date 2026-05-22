@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskFlow</string>
+    <string name="all_tasks">ALL TASKS</string>
+    <string name="quick_add_hint">I want to...</string>
+</resources>
